@@ -6,7 +6,7 @@ I work on radio telescope backends, radio frequency interference (RFI), fast rad
 
 - Managed **GREENBURST**, the real-time commensal FRB/pulsar search on the Green Bank Telescope (24,000 h of data),
   in 2021–2023, and I still advise its students and develop it; renovated **ALFABURST** at Arecibo; former member of the **CHIME** collaboration (2020–2024)
-- Member of the **Simons Observatory** collaboration since 2024; Research Software Engineer for **Simons Observatory:UK**, now Senior Research Platforms Engineer
+- Member of the **Simons Observatory** collaboration since 2024; Research Software Engineer for **Simons Observatory:UK** (2024–2026), now Senior Research Platforms Engineer at the University of Manchester
 - Interests: telescope commissioning and calibration, real-time RFI mitigation, measuring pipeline completeness
   with pulse injection, GPU data processing, and reproducible software environments
 
@@ -36,3 +36,4 @@ I work on radio telescope backends, radio frequency interference (RFI), fast rad
 - Aggarwal et al. 2020, *Your: Your Unified Reader*, JOSS — [doi:10.21105/joss.02750](https://doi.org/10.21105/joss.02750)
 
 Full list: [ORCID 0000-0002-3354-3859](https://orcid.org/0000-0002-3354-3859)
+
